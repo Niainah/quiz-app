@@ -25,7 +25,6 @@ npm install
  cd backend 
  node index.js 
 ```
-**frontend react**
 2. lancer l'application react
 ```bash
  cd frontend 
