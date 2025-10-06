@@ -1,0 +1,34 @@
+{
+"questions": [
+    {
+    "id": 1,
+    "question": "HEI c'est quoi",
+    "options": ["Haute École d'Informatique", "Hiérarchie des Écoles d'Ingénieurs", "Manière de saluer", "lieu de picnic"],
+    "correctAnswer": "Haute École d'Informatique"
+    },
+    {
+    "id": 2,
+    "question": "Qui est le president de Madagascar",
+    "options": ["Baba Rakotoarisoa", "Kolo RAHARIJAONA","Andry Rajoelina","Jean Jacque Rousseaux"],
+    "correctAnswer": "Andry Rajoelina"
+    },
+    {
+    "id": 3,
+    "question": "Quelle est la forme de la terre ?",
+    "options": ["ovale", "carré", "triangle", "ronde"],
+    "correctAnswer": "ronde"
+    },
+    {
+    "id": 4,
+    "question": "Que font 9 x 7 ?",
+    "options": ["56", "63", "72", "81"],
+    "correctAnswer": "63"
+    },
+    {
+    "id": 5,
+    "question": "Quel est la capitale de Madagascar",
+    "options": ["Tuléar", "Tamatave", "Tananarive", "Majunga"],
+    "correctAnswer": "Tananarive"
+    }
+]
+}
